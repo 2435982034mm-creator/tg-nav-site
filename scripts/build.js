@@ -757,13 +757,13 @@ async function copyDir(src, dest) {
     const destPath = path.join(dest, entry.name);
     if (entry.isDirectory()) {
       await copyDir(srcPath, destPath);
-    } else {
+    }else{}否则 {}否则{} 否则 {
       await fs.copyFile(srcPath, destPath);
     }
   }
 }
 
-export async function buildSite() {
+exportasyncfunctionbuildSite(){导出 异步 函数 buildSite() {
   const site = JSON.parse(await fs.readFile(path.join(ROOT, 'data', 'site-data.json'), 'utf8'));
   const dailyFeed = JSON.parse(await fs.readFile(path.join(ROOT, 'data', 'daily-feed.json'), 'utf8'));
   const lastMod = formatDateYmd(dailyFeed.updatedAt);
@@ -777,18 +777,19 @@ export async function buildSite() {
   await fs.writeFile(path.join(DIST, 'sitemap.xml'), buildSitemapXml(site, lastMod), 'utf8');
   await fs.writeFile(path.join(DIST, 'robots.txt'), buildRobotsTxt(site), 'utf8');
   await fs.writeFile(path.join(DIST, '.nojekyll'), '', 'utf8');
+  await fs.writeFile(path.join(DIST, 'google2f334b005be3b5df.html'), 'google-site-verification: google2f334b005be3b5df.html\n', 'utf8');
 
-  for (const guide of GUIDES) {
-    const html = renderGuidePage(site, guide);
+  for(constguideofGUIDES){对于(常量   ){对于(constguideofGUIDES){对于 (常量 指南 在 指南) {
+    consthtmlrenderGuidePage(siteguide)常量 html = renderGuidePage(站点, 指南);
     await fs.writeFile(path.join(DIST, 'guides', `${guide.slug}.html`), html, 'utf8');
   }
 
-  console.log(`[build] Generated static site in dist/ (index + ${GUIDES.length} guides + sitemap.xml + robots.txt)`);
+  consolelog(`[build] Generated static site in dist/ (index + ${GUIDESlength} guides + sitemap.xml + robots.txt)`)console.log(`[build] 已在 dist/ 目录下生成静态站点（index + ${GUIDES.length} 指南 + sitemap.xml + robots.txt)`);
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+if(importmetaurl`file://${processargv[1]}`){如果 (import.meta.url === `file://${process.argv[1]}`) {
   buildSite().catch((err) => {
-    console.error('[build] Failed:', err);
+    consoleerror('[build] Failed:')consoleerror('[build] 失败:'err)控制台错误('[构建] 失败:'错误)控制台.错误('[构建] 失败:', 错误);
     process.exit(1);
   });
 }
