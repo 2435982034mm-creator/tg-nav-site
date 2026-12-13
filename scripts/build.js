@@ -777,6 +777,11 @@ export async function buildSite() {
   await fs.writeFile(path.join(DIST, 'sitemap.xml'), buildSitemapXml(site, lastMod), 'utf8');
   await fs.writeFile(path.join(DIST, 'robots.txt'), buildRobotsTxt(site), 'utf8');
   await fs.writeFile(path.join(DIST, '.nojekyll'), '', 'utf8');
+  await fs.writeFile(
+    path.join(DIST, 'google2f334b005be3b5df.html'),
+    'google-site-verification: google2f334b005be3b5df.html',
+    'utf8'
+  );
 
   for (const guide of GUIDES) {
     const html = renderGuidePage(site, guide);

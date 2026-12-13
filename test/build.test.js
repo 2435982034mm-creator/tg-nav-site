@@ -66,10 +66,12 @@ test('buildSite generates complete SEO site with exact URLs, JSON-LD, 4 guides, 
   const robots = await fs.readFile(path.join(DIST, 'robots.txt'), 'utf8');
   assert.ok(robots.includes(`Sitemap: ${EXPECTED_SITE_URL}/sitemap.xml`));
 
-  // Verify static assets and .nojekyll exist
+  // Verify static assets, .nojekyll, and Google Search Console verification file exist
   await fs.access(path.join(DIST, '.nojekyll'));
   await fs.access(path.join(DIST, '404.html'));
   await fs.access(path.join(DIST, 'assets', 'style.css'));
   await fs.access(path.join(DIST, 'assets', 'app.js'));
   await fs.access(path.join(DIST, 'assets', 'favicon.svg'));
+  const gscVerify = await fs.readFile(path.join(DIST, 'google2f334b005be3b5df.html'), 'utf8');
+  assert.equal(gscVerify, 'google-site-verification: google2f334b005be3b5df.html');
 });
