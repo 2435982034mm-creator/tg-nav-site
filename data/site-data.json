@@ -1,0 +1,225 @@
+{
+  "siteName": "电报指南 TGNav",
+  "siteTagline": "Telegram 中文搜索引擎、官方汉化与精选频道导航站",
+  "siteDescription": "电报指南 TGNav 收录好用的 Telegram 中文搜索引擎（快搜、SOSO 搜搜）、一键官方简体中文汉化包、精选科技与 AI 频道、实用机器人以及搜索/汉化/防封/效率图文指南，每日自动更新科技与 TG 资讯。",
+  "siteUrl": "https://2435982034mm-creator.github.io/tg-nav-site",
+  "channel": {
+    "name": "极客工具与 AI 精选",
+    "username": "@geek_ai_tools",
+    "url": "https://t.me/geek_ai_tools",
+    "ctaText": "订阅 TG 精选频道"
+  },
+  "searchEngines": [
+    {
+      "id": "kuai",
+      "name": "快搜",
+      "badge": "主力推荐 · 中文检索快",
+      "tagline": "Telegram 热门中文频道、群组与资源精准搜索机器人",
+      "description": "响应速度快、中文分词与热门资源覆盖全，适合按关键词查找 AI 工具、软件教程、技术群组、影视字幕与垂直资讯频道。",
+      "url": "https://t.me/kuai?start=a_2JLZWAU",
+      "cta": "立即打开快搜",
+      "highlights": ["频道/群组/机器人全量检索", "支持关键词组合筛选", "手机端与桌面端即点即用"]
+    },
+    {
+      "id": "soso",
+      "name": "SOSO 搜搜",
+      "badge": "口碑备选 · 分类索引全",
+      "tagline": "老牌 Telegram 中文索引与热榜发现机器人",
+      "description": "内置分类榜单与热门标签导航，支持按频道人数与活跃度浏览，适合探索小众兴趣群组、开源社区与日常实用机器人。",
+      "url": "https://t.me/soso?start=a_5539368663",
+      "cta": "立即打开 SOSO 搜搜",
+      "highlights": ["分类热榜辅助发现", "支持按频道/群组类型切换", "与快搜互补覆盖更广"]
+    }
+  ],
+  "hotKeywords": [
+    "AI 工具",
+    "开源项目",
+    "中文语言包",
+    "效率软件",
+    "GitHub 热门",
+    "科技周刊",
+    "Telegram 机器人",
+    "独立开发",
+    "Markdown 笔记",
+    "Docker 自托管",
+    "电子书",
+    "开源免费软件"
+  ],
+  "localizationPacks": [
+    {
+      "id": "zh-hans-beta",
+      "name": "简体中文（官方众包推荐）",
+      "badge": "推荐 · 更新及时",
+      "desc": "Telegram 官方翻译平台维护的简体中文语言包，覆盖桌面端、iOS、Android 与 macOS 最新界面词条。",
+      "url": "https://t.me/setlanguage/zh-hans-beta",
+      "tag": "官方语言包"
+    },
+    {
+      "id": "zhcncc",
+      "name": "简体中文（经典通用版）",
+      "badge": "备选 · 译文自然",
+      "desc": "社区高完成度简体中文方案，贴合国内日常软件用语习惯，点击后在客户端确认即可一键生效。",
+      "url": "https://t.me/setlanguage/zhcncc",
+      "tag": "官方语言包"
+    },
+    {
+      "id": "zh-hant-beta",
+      "name": "繁體中文（香港 / 台灣）",
+      "badge": "繁体官方",
+      "desc": "Telegram 官方翻译平台繁体中文语言包，适合习惯繁体界面的多平台用户一键切换。",
+      "url": "https://t.me/setlanguage/zh-hant-beta",
+      "tag": "官方语言包"
+    },
+    {
+      "id": "tg-apps",
+      "name": "Telegram 官方客户端下载",
+      "badge": "安全直达",
+      "desc": "仅建议通过官网或正规应用商店下载客户端，避免第三方魔改包带来的账号风控与隐私泄露风险。",
+      "url": "https://telegram.org/apps",
+      "tag": "官方客户端"
+    }
+  ],
+  "categories": [
+    { "id": "all", "name": "全部精选" },
+    { "id": "ai-tech", "name": "AI 与科技频道" },
+    { "id": "official", "name": "官方与安全工具" },
+    { "id": "bots", "name": "实用效率机器人" },
+    { "id": "clients", "name": "客户端与开发资源" }
+  ],
+  "directory": [
+    {
+      "id": "geek-ai-tools",
+      "name": "极客工具与 AI 精选",
+      "handle": "@geek_ai_tools",
+      "category": "ai-tech",
+      "featured": true,
+      "desc": "本站配套垂直精选频道：每日自动筛选少数派、小众软件、V2EX 分享创造、阮一峰周刊与 GitHub 近 7 天热门开源，夜间自动静音，零广告打扰。",
+      "tags": ["AI 工具", "开源精选", "效率软件", "每 4 小时更新"],
+      "url": "https://t.me/geek_ai_tools"
+    },
+    {
+      "id": "tg-official-news",
+      "name": "Telegram Tips & News",
+      "handle": "@telegram",
+      "category": "official",
+      "featured": false,
+      "desc": "Telegram 官方公告频道，第一时间发布大版本新功能介绍、桌面端与移动端更新亮点。",
+      "tags": ["官方频道", "版本动态"],
+      "url": "https://t.me/telegram"
+    },
+    {
+      "id": "tg-tips",
+      "name": "Telegram Tips",
+      "handle": "@TelegramTips",
+      "category": "official",
+      "featured": false,
+      "desc": "官方功能技巧频道，用动图演示隐私设置、文件夹分组、定时消息、主题美化等隐藏玩法。",
+      "tags": ["官方技巧", "新手必看"],
+      "url": "https://t.me/TelegramTips"
+    },
+    {
+      "id": "spambot",
+      "name": "Spam Info Bot（双向限制申诉）",
+      "handle": "@SpamBot",
+      "category": "official",
+      "featured": false,
+      "desc": "Telegram 官方风控状态查询与申诉机器人，遇到「只能给双向联系人发消息」时可直接查询原因并提交解封。",
+      "tags": ["防封解限", "官方 Bot"],
+      "url": "https://t.me/SpamBot"
+    },
+    {
+      "id": "botfather",
+      "name": "BotFather（官方机器人管家）",
+      "handle": "@BotFather",
+      "category": "bots",
+      "featured": false,
+      "desc": "创建和管理 Telegram 机器人的唯一官方入口，支持申请 Token、配置菜单命令、头像与 Mini App。",
+      "tags": ["机器人开发", "官方 Bot"],
+      "url": "https://t.me/BotFather"
+    },
+    {
+      "id": "userinfobot",
+      "name": "RawDataBot / ID 查询工具",
+      "handle": "@RawDataBot",
+      "category": "bots",
+      "featured": false,
+      "desc": "转发消息即可查看用户 Chat ID、频道数字 ID 与消息 JSON 结构，配置自动化通知与频道 Bot 必备。",
+      "tags": ["Chat ID", "自动化调试"],
+      "url": "https://t.me/RawDataBot"
+    },
+    {
+      "id": "kuai-bot-dir",
+      "name": "快搜中文搜索引擎",
+      "handle": "@kuai",
+      "category": "bots",
+      "featured": false,
+      "desc": "输入中文关键词即可快速检索高活跃频道、技术交流群与公开资料，支持分页翻阅与类型过滤。",
+      "tags": ["中文搜索", "频道索引"],
+      "url": "https://t.me/kuai?start=a_2JLZWAU"
+    },
+    {
+      "id": "soso-bot-dir",
+      "name": "SOSO 搜搜中文索引",
+      "handle": "@soso",
+      "category": "bots",
+      "featured": false,
+      "desc": "覆盖广泛的 Telegram 中文搜索机器人，支持按群组/频道分类筛选和热门关键词榜单浏览。",
+      "tags": ["中文搜索", "热榜发现"],
+      "url": "https://t.me/soso?start=a_5539368663"
+    },
+    {
+      "id": "tdesktop-releases",
+      "name": "Telegram Desktop 官方开源仓库",
+      "handle": "telegramdesktop/tdesktop",
+      "category": "clients",
+      "featured": false,
+      "desc": "Telegram 桌面端（Windows / macOS / Linux）官方 GitHub 开源仓库与正式版 Releases 下载页。",
+      "tags": ["开源客户端", "GitHub Releases"],
+      "url": "https://github.com/telegramdesktop/tdesktop/releases"
+    },
+    {
+      "id": "translations-portal",
+      "name": "Telegram 官方翻译众包平台",
+      "handle": "translations.telegram.org",
+      "category": "clients",
+      "featured": false,
+      "desc": "查看简体中文、繁体中文等各平台语言包的实时翻译进度，参与词条校对与提交。",
+      "tags": ["官方汉化", "多语言"],
+      "url": "https://translations.telegram.org/"
+    },
+    {
+      "id": "core-bot-api",
+      "name": "Telegram Bot API 官方文档",
+      "handle": "core.telegram.org/bots/api",
+      "category": "ai-tech",
+      "featured": false,
+      "desc": "开发者构建频道自动推送、RSS 订阅、AI 问答与 Webhook 自动化工作流的权威接口文档。",
+      "tags": ["Bot API", "开发文档"],
+      "url": "https://core.telegram.org/bots/api"
+    },
+    {
+      "id": "instant-view",
+      "name": "Telegram Instant View 模板工具",
+      "handle": "instantview.telegram.org",
+      "category": "clients",
+      "featured": false,
+      "desc": "为文章与博客链接生成零加载延迟的 Telegram 即时预览排版，显著提升频道阅读体验。",
+      "tags": ["阅读优化", "频道运营"],
+      "url": "https://instantview.telegram.org/"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Telegram 原生搜索为什么搜不到中文频道和群组？",
+      "a": "Telegram 原生全局搜索主要匹配精准用户名（@username）与部分英文公开名称，对中文分词支持较弱。使用快搜或 SOSO 搜搜等中文索引机器人，输入中文关键词即可快速找到对应主题的频道与群组。"
+    },
+    {
+      "q": "点击官方汉化链接安全吗？会不会盗号？",
+      "a": "以 https://t.me/setlanguage/ 开头的链接是 Telegram 原生语言包协议，只会替换客户端界面文字，不会获取账号权限、聊天记录或手机号。请务必认准 t.me/setlanguage/ 前缀，切勿下载来路不明的「中文破解版」安装包。"
+    },
+    {
+      "q": "新注册账号如何降低被封或触发双向限制的风险？",
+      "a": "建议使用官方客户端登录，立即开启两步验证（2FA）并隐藏手机号；新号前 7 天避免高频私聊陌生人、短时间连续加大量群组或群发广告链接；如遇误判可通过 @SpamBot 查看状态并提交英文申诉。"
+    }
+  ]
+}

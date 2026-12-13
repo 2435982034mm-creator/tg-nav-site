@@ -1,0 +1,16 @@
+{
+  "name": "tg-nav-site",
+  "version": "1.0.0",
+  "description": "电报指南 TGNav — Telegram 中文搜索引擎、官方汉化与精选频道 SEO 导航站（零依赖 Node.js 22 + GitHub Pages）",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "fetch:rss": "node scripts/fetch-rss.js",
+    "build": "node scripts/build.js",
+    "build:full": "node scripts/fetch-rss.js && node scripts/build.js",
+    "test": "node --test test/*.test.js"
+  },
+  "private": true
+}

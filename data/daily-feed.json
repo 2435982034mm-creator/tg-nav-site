@@ -1,0 +1,67 @@
+{
+  "updatedAt": "2026-12-13T00:30:00.000Z",
+  "updatedAtCst": "2026-12-13 08:30 CST",
+  "sources": [
+    "少数派",
+    "小众软件",
+    "阮一峰科技周刊",
+    "GitHub 热门开源",
+    "Telegram Desktop"
+  ],
+  "items": [
+    {
+      "sourceId": "tdesktop",
+      "sourceName": "Telegram Desktop",
+      "title": "Telegram Desktop 官方桌面端持续更新，优化中文检索与跨平台性能",
+      "url": "https://github.com/telegramdesktop/tdesktop/releases",
+      "summary": "查看 Telegram Desktop Windows / macOS / Linux 最新正式版本与完整更新日志，建议始终通过官网或 GitHub Releases 升级。",
+      "publishedAt": "2026-12-13T00:00:00.000Z",
+      "tag": "客户端更新"
+    },
+    {
+      "sourceId": "ruanyifeng",
+      "sourceName": "阮一峰科技周刊",
+      "title": "科技爱好者周刊：每周精选开源项目、AI 工具与开发文章",
+      "url": "https://www.ruanyifeng.com/blog/",
+      "summary": "每周五发布的中文高质量科技周刊，涵盖开源软件、效率工具、开发者动态与深度阅读推荐。",
+      "publishedAt": "2026-12-12T08:00:00.000Z",
+      "tag": "科技周刊"
+    },
+    {
+      "sourceId": "sspai",
+      "sourceName": "少数派",
+      "title": "少数派效率与数字生活精选：跨平台工具与 AI 工作流实战",
+      "url": "https://sspai.com/",
+      "summary": "聚焦效率软件、自动化脚本、笔记系统与数字生活体验，GitHub Actions 每日北京时间 08:30 自动同步最新文章。",
+      "publishedAt": "2026-12-12T06:00:00.000Z",
+      "tag": "效率与工具"
+    },
+    {
+      "sourceId": "appinn",
+      "sourceName": "小众软件",
+      "title": "小众软件每日发现：免费、轻量、实用的跨平台开源小工具",
+      "url": "https://www.appinn.com/",
+      "summary": "发掘真正解决痛点的桌面与浏览器效率小工具，每日自动拉取最新 RSS 摘要并更新到本站。",
+      "publishedAt": "2026-12-12T04:00:00.000Z",
+      "tag": "实用软件"
+    },
+    {
+      "sourceId": "github",
+      "sourceName": "GitHub 热门开源",
+      "title": "GitHub 近 7 天高星开源项目精选：AI Agent 与开发者工具",
+      "url": "https://github.com/trending",
+      "summary": "每日自动追踪近 7 天新晋高星开源仓库，同步精选推送至 @geek_ai_tools Telegram 频道。",
+      "publishedAt": "2026-12-12T02:00:00.000Z",
+      "tag": "开源热点"
+    },
+    {
+      "sourceId": "channel",
+      "sourceName": "极客工具与 AI 精选",
+      "title": "订阅 @geek_ai_tools：每 4 小时自动同步 6 大科技源精选卡片",
+      "url": "https://t.me/geek_ai_tools",
+      "summary": "涵盖少数派、小众软件、V2EX 分享创造、阮一峰科技周刊、GitHub 热门与 Telegram Desktop 更新，夜间自动静音。",
+      "publishedAt": "2026-12-12T00:00:00.000Z",
+      "tag": "配套频道"
+    }
+  ]
+}
